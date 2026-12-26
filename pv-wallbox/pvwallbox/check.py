@@ -83,7 +83,7 @@ def check_cloud(r: Report, cfg: dict) -> None:
         r.fail("Kein API-Token eingetragen",
                "solaxcloud.com → Service → API → Token kopieren und als token_id eintragen")
         return
-    if not sn:
+    if not sn or sn == "DEINE_REGISTRIERNUMMER":
         r.fail("wifi_sn fehlt", "Registriernummer des Datenloggers eintragen (steht auf dem Stick)")
         return
 
